@@ -1,0 +1,9 @@
+# .codebase-standard/manifest.yaml
+# Source of truth สำหรับ current approved version per module
+# SA ต้อง update ทุกครั้งที่ bump version หรือสร้าง module ใหม่
+
+modules: {}
+contracts: {}
+shared:
+  current_version: null
+  status: draft
